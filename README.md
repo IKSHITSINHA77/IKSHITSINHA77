@@ -14,7 +14,7 @@
 
 <br/>
 
-## 01 / About
+## About
 
 > **Building intelligent solutions.**
 
@@ -28,7 +28,7 @@ I'm a Computer Science undergraduate specializing in **Cybersecurity**, interest
 
 <br/>
 
-## 02 / Technology
+## Technology
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=python,java,js,html,css,flask,fastapi,nodejs,mysql,git,github,linux,gcp,vscode&theme=dark&perline=7" />
@@ -44,7 +44,7 @@ I'm a Computer Science undergraduate specializing in **Cybersecurity**, interest
 
 <br/>
 
-## 03 / Selected Work
+## Selected Work
 
 <table>
   <tr>
@@ -83,7 +83,7 @@ I'm a Computer Science undergraduate specializing in **Cybersecurity**, interest
 
 <br/>
 
-## 04 / Experience
+## Experience
 
 | Role | Organization | Period |
 |:--|:--|:--|
@@ -93,7 +93,7 @@ I'm a Computer Science undergraduate specializing in **Cybersecurity**, interest
 
 <br/>
 
-## 05 / Certifications
+## Certifications
 
 - **Python Developer Certification** — freeCodeCamp
 - **Advanced SQL: Programming Constructs & Stored Functions** — upGrad
@@ -101,7 +101,7 @@ I'm a Computer Science undergraduate specializing in **Cybersecurity**, interest
 
 <br/>
 
-## 06 / GitHub Activity
+## GitHub Activity
 
 <div align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=IKSHITSINHA77&show_icons=true&hide_border=true&bg_color=0b1220&title_color=55e6ff&icon_color=55e6ff&text_color=c9d8e5&rank_icon=github" />
