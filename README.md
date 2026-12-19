@@ -3,6 +3,8 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/IKSHITSINHA77/IKSHITSINHA77/main/assets/profile-banner.svg" width="100%" alt="Ikshit Sinha — AI/ML and Backend Developer" />
   <br/><br/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=55E6FF&center=true&vCenter=true&width=700&lines=AI%2FML+%26+Backend+Developer;Python+%7C+Machine+Learning+%7C+APIs;Building+intelligent+solutions.;Learning.+Building.+Improving." alt="Typing introduction" />
+  <br/><br/>
   <a href="https://www.linkedin.com/in/ikshit-sinha-a76883288/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
   &nbsp;
   <a href="mailto:ikshitsinham@gmail.com"><img src="https://img.shields.io/badge/EMAIL-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
@@ -14,7 +16,7 @@
 
 <br/>
 
-## About
+## 01 / About
 
 > **Building intelligent solutions.**
 
@@ -28,7 +30,7 @@ I'm a Computer Science undergraduate specializing in **Cybersecurity**, interest
 
 <br/>
 
-## Technology
+## 02 / Technology
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=python,java,js,html,css,flask,fastapi,nodejs,mysql,git,github,linux,gcp,vscode&theme=dark&perline=7" />
@@ -44,7 +46,22 @@ I'm a Computer Science undergraduate specializing in **Cybersecurity**, interest
 
 <br/>
 
-## Selected Work
+## 03 / Currently Exploring
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="25%"><b>01</b><br/>🤖<br/><b>AI & LLMs</b><br/><sub>Practical AI applications</sub></td>
+      <td align="center" width="25%"><b>02</b><br/>⚙️<br/><b>Backend</b><br/><sub>APIs & system design</sub></td>
+      <td align="center" width="25%"><b>03</b><br/>🧩<br/><b>DSA</b><br/><sub>Problem solving in Python</sub></td>
+      <td align="center" width="25%"><b>04</b><br/>🐧<br/><b>Linux & Networks</b><br/><sub>Systems fundamentals</sub></td>
+    </tr>
+  </table>
+</div>
+
+<br/>
+
+## 04 / Selected Work
 
 <table>
   <tr>
@@ -69,6 +86,7 @@ I'm a Computer Science undergraduate specializing in **Cybersecurity**, interest
       <sub>End-to-end predictive modelling</sub><br/><br/>
       A regression pipeline with data analysis, model comparison, tuning, and reusable predictions.
       <br/><br/>
+      <a href="https://github.com/IKSHITSINHA77/Student-Performance-Prediction/blob/main/visualizations/correlation_heatmap.png"><img src="https://raw.githubusercontent.com/IKSHITSINHA77/Student-Performance-Prediction/main/visualizations/correlation_heatmap.png" width="100%" alt="Student performance correlation heatmap" /></a>
       <sub>PYTHON · SCIKIT-LEARN · PANDAS · NUMPY</sub>
     </td>
     <td width="50%" valign="top">
@@ -83,7 +101,7 @@ I'm a Computer Science undergraduate specializing in **Cybersecurity**, interest
 
 <br/>
 
-## Experience
+## 05 / Experience
 
 | Role | Organization | Period |
 |:--|:--|:--|
@@ -93,7 +111,7 @@ I'm a Computer Science undergraduate specializing in **Cybersecurity**, interest
 
 <br/>
 
-## Certifications
+## 06 / Certifications
 
 - **Python Developer Certification** — freeCodeCamp
 - **Advanced SQL: Programming Constructs & Stored Functions** — upGrad
@@ -101,7 +119,13 @@ I'm a Computer Science undergraduate specializing in **Cybersecurity**, interest
 
 <br/>
 
-## GitHub Activity
+## 07 / Contribution Graph
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=IKSHITSINHA77&bg_color=0b1220&color=c9d8e5&line=55e6ff&point=ffffff&area=true&area_color=123b55&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
+</div>
+
+## 08 / GitHub Statistics
 
 <div align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=IKSHITSINHA77&show_icons=true&hide_border=true&bg_color=0b1220&title_color=55e6ff&icon_color=55e6ff&text_color=c9d8e5&rank_icon=github" />
@@ -109,6 +133,16 @@ I'm a Computer Science undergraduate specializing in **Cybersecurity**, interest
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IKSHITSINHA77&layout=compact&hide_border=true&bg_color=0b1220&title_color=55e6ff&text_color=c9d8e5" />
   <br/><br/>
   <img src="https://streak-stats.demolab.com?user=IKSHITSINHA77&hide_border=true&background=0B1220&ring=55E6FF&fire=55E6FF&currStreakLabel=55E6FF&sideLabels=C9D8E5&dates=8195A8" />
+</div>
+
+## 09 / Contribution Snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IKSHITSINHA77/IKSHITSINHA77/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/IKSHITSINHA77/IKSHITSINHA77/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/IKSHITSINHA77/IKSHITSINHA77/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
 </div>
 
 <br/>
