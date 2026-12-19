@@ -1,147 +1,120 @@
-<!-- PROFILE HEADER -->
+<!-- ═══════════════════════ PROFILE HEADER ═══════════════════════ -->
+
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07111f,45:102a43,100:00c2ff&height=190&section=header&text=IKSHIT%20SINHA&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20%7C%20BACKEND%20%7C%20PYTHON%20DEVELOPER&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
-
-### Building intelligent solutions.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ikshit-sinha-a76883288/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/IKSHITSINHA77)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ikshitsinham@gmail.com)
-
+  <img src="https://raw.githubusercontent.com/IKSHITSINHA77/IKSHITSINHA77/main/assets/profile-banner.svg" width="100%" alt="Ikshit Sinha — AI/ML and Backend Developer" />
+  <br/><br/>
+  <a href="https://www.linkedin.com/in/ikshit-sinha-a76883288/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  &nbsp;
+  <a href="mailto:ikshitsinham@gmail.com"><img src="https://img.shields.io/badge/EMAIL-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
+  &nbsp;
+  <a href="https://github.com/IKSHITSINHA77"><img src="https://img.shields.io/badge/GITHUB-161B22?style=flat-square&logo=github&logoColor=white" /></a>
+  <br/><br/>
+  <img src="https://komarev.com/ghpvc/?username=IKSHITSINHA77&style=flat-square&color=0ea5e9&label=PROFILE+VIEWS" alt="Profile views" />
 </div>
 
----
+<br/>
 
-## whoami
+## 01 / About
 
-I'm a **Computer Science undergraduate specializing in Cybersecurity**, interested in building practical software at the intersection of **AI/ML, backend engineering, and intelligent automation**.
+> **Building intelligent solutions.**
 
-- 🎓 B.Tech in Computer Science & Engineering (Cybersecurity) — Dayananda Sagar Academy of Technology and Management, Bengaluru
+I'm a Computer Science undergraduate specializing in **Cybersecurity**, interested in the engineering behind intelligent applications — from machine learning workflows to reliable backend systems.
+
+- 🎓 B.Tech CSE (Cybersecurity) — Dayananda Sagar Academy of Technology and Management, Bengaluru
 - 💼 Advanced AI Development Intern at **XTRAGRAD**
-- 🧠 Exploring machine learning, LLM-powered applications, and backend system design
-- 🛠️ I enjoy turning ideas into useful, testable applications
-- 🌱 Currently strengthening **DSA, Linux, networking, and backend development**
-- 🤝 Open to collaborating on meaningful AI, Python, and open-source projects
+- 🧠 Interested in AI/ML, LLM-powered applications, Python, and backend engineering
+- 🌱 Currently sharpening my foundations in DSA, Linux, networking, and system design
+- 🤝 Always open to thoughtful collaborations and open-source contributions
 
----
+<br/>
 
-## tech-stack
+## 02 / Technology
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,java,js,html,css,flask,fastapi,nodejs,mysql,git,github,linux,gcp,vscode&perline=7" />
-
+  <img src="https://skillicons.dev/icons?i=python,java,js,html,css,flask,fastapi,nodejs,mysql,git,github,linux,gcp,vscode&theme=dark&perline=7" />
 </div>
-
-**AI / Data:** Scikit-learn · Pandas · NumPy · Streamlit · LLM application development  
-**Backend:** Flask · FastAPI · REST APIs · SQL  
-**Foundations:** Data Structures & Algorithms · Linux · Git · Cybersecurity
-
----
-
-## featured-projects
 
 <table>
-<tr>
-<td width="50%" valign="top">
-
-### [Vireo Support Analytics](https://github.com/IKSHITSINHA77/vireo-support-analytics)
-
-An AI-assisted support analytics dashboard for exploring ticket operations and service performance.
-
-- CSAT, handle-time, and SLA analysis
-- Agent and channel-level reporting
-- Data validation and reproducible checks
-- Synthetic demo mode
-
-**Stack:** Python · Streamlit · Pandas · NumPy · Plotly · Scikit-learn
-
-</td>
-<td width="50%" valign="top">
-
-### [AETHOS — Agentic Image Architect](https://github.com/IKSHITSINHA77/AETHOS-AI-IMAGE-ARCHITECT)
-
-A multi-stage AI workflow for visual understanding and creative analysis.
-
-- Object detection with YOLOv8
-- Image captioning with BLIP
-- OCR with Tesseract
-- Agent-style orchestration and critic loop
-
-**Stack:** Python · Flask · YOLOv8 · Transformers · OCR · JavaScript
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [Student Performance Prediction](https://github.com/IKSHITSINHA77/Student-Performance-Prediction)
-
-An end-to-end ML regression workflow to estimate final mathematics grades from student data.
-
-- Data cleaning and exploratory analysis
-- Regression models and hyperparameter tuning
-- Model evaluation with MAE, RMSE, and R²
-- Reusable prediction pipeline
-
-**Stack:** Python · Pandas · NumPy · Scikit-learn · Matplotlib
-
-</td>
-<td width="50%" valign="top">
-
-### [MediVerify Assistant](https://github.com/IKSHITSINHA77/mediverify-assistent)
-
-A health-information assistant prototype focused on guided conversations, safety checks, and structured reports.
-
-- Rule-based safety and symptom intake
-- Medicine and lab-information modules
-- Conversation context and report generation
-- Optional LLM integration
-
-**Stack:** Python · FastAPI · React · Vite · LLM integration
-
-</td>
-</tr>
+  <tr>
+    <td width="33%" valign="top"><b>AI & Data</b><br/>Scikit-learn<br/>Pandas · NumPy<br/>Streamlit<br/>LLM applications</td>
+    <td width="33%" valign="top"><b>Backend</b><br/>Python<br/>Flask · FastAPI<br/>REST APIs<br/>SQL</td>
+    <td width="33%" valign="top"><b>Foundations</b><br/>Java · JavaScript<br/>Linux · Git<br/>Data Structures<br/>Cybersecurity</td>
+  </tr>
 </table>
 
----
+<br/>
 
-## experience
+## 03 / Selected Work
 
-- **Advanced AI Development Intern** — XTRAGRAD Pvt. Ltd. · Sep 2026 – Present
-- **AI Web Developer Intern** — InAmigos Foundation · Aug 2026
-- **Open Source Contributor** — Social Summer of Code · Jun 2026 – Aug 2026
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/IKSHITSINHA77/vireo-support-analytics"><b>VIREO / Support Analytics ↗</b></a><br/>
+      <sub>AI-assisted operational intelligence</sub><br/><br/>
+      A dashboard for support-ticket performance, service quality, and SLA analysis.
+      <br/><br/>
+      <sub>PYTHON · STREAMLIT · PANDAS · PLOTLY</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/IKSHITSINHA77/AETHOS-AI-IMAGE-ARCHITECT"><b>AETHOS / Agentic Image Architect ↗</b></a><br/>
+      <sub>Multi-model visual understanding</sub><br/><br/>
+      An orchestrated image workflow combining object detection, captioning, and OCR.
+      <br/><br/>
+      <sub>PYTHON · FLASK · YOLOv8 · BLIP · OCR</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/IKSHITSINHA77/Student-Performance-Prediction"><b>ML / Student Performance ↗</b></a><br/>
+      <sub>End-to-end predictive modelling</sub><br/><br/>
+      A regression pipeline with data analysis, model comparison, tuning, and reusable predictions.
+      <br/><br/>
+      <sub>PYTHON · SCIKIT-LEARN · PANDAS · NUMPY</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/IKSHITSINHA77/mediverify-assistent"><b>MEDIVERIFY / Health Assistant ↗</b></a><br/>
+      <sub>Safety-aware conversational prototype</sub><br/><br/>
+      A health-information assistant prototype with guided intake, safety checks, and structured reports.
+      <br/><br/>
+      <sub>FASTAPI · REACT · PYTHON · LLM</sub>
+    </td>
+  </tr>
+</table>
 
----
+<br/>
 
-## certifications
+## 04 / Experience
+
+| Role | Organization | Period |
+|:--|:--|:--|
+| Advanced AI Development Intern | **XTRAGRAD Pvt. Ltd.** | Sep 2026 – Present |
+| AI Web Developer Intern | **InAmigos Foundation** | Aug 2026 |
+| Open Source Contributor | **Social Summer of Code** | Jun – Aug 2026 |
+
+<br/>
+
+## 05 / Certifications
 
 - **Python Developer Certification** — freeCodeCamp
 - **Advanced SQL: Programming Constructs & Stored Functions** — upGrad
 - **Prompt Design in Vertex AI** — Google Cloud Skill Badge
 
----
+<br/>
 
-## github-stats
+## 06 / GitHub Activity
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=IKSHITSINHA77&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00c2ff&icon_color=00c2ff&text_color=c9d1d9&rank_icon=github" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IKSHITSINHA77&layout=compact&hide_border=true&bg_color=0d1117&title_color=00c2ff&text_color=c9d1d9" />
-
-<img src="https://streak-stats.demolab.com?user=IKSHITSINHA77&hide_border=true&background=0D1117&ring=00C2FF&fire=00C2FF&currStreakLabel=00C2FF&sideLabels=C9D1D9&dates=8B949E" />
-
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=IKSHITSINHA77&show_icons=true&hide_border=true&bg_color=0b1220&title_color=55e6ff&icon_color=55e6ff&text_color=c9d8e5&rank_icon=github" />
+  &nbsp;
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IKSHITSINHA77&layout=compact&hide_border=true&bg_color=0b1220&title_color=55e6ff&text_color=c9d8e5" />
+  <br/><br/>
+  <img src="https://streak-stats.demolab.com?user=IKSHITSINHA77&hide_border=true&background=0B1220&ring=55E6FF&fire=55E6FF&currStreakLabel=55E6FF&sideLabels=C9D8E5&dates=8195A8" />
 </div>
 
----
+<br/>
 
 <div align="center">
-
-### Let's build something meaningful.
-
-*Curiosity-driven. Consistent by design. Always learning.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c2ff,55:102a43,100:07111f&height=100&section=footer" width="100%" />
-
+  <sub>Curiosity is the beginning. Consistency does the engineering.</sub>
+  <br/><br/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:07111f,50:102a43,100:00c2ff&height=100&section=footer" width="100%" />
 </div>
